@@ -83,7 +83,7 @@ rt_heatmap <- ggplot(rt_heatmap_data,
     plot.margin = margin(2, 2, 1, 2, unit = "mm")
   )
 
-# 5. Save publication-quality versions
+# 6. Save publication-quality versions
 
 # Vector PDF
 ggsave(
@@ -114,4 +114,4 @@ ppt <- read_pptx()
 ppt <- add_slide(ppt, layout = "Title and Content")
 ppt <- ph_with(ppt, value = dml(ggobj = rt_heatmap),
                location = ph_location_type(type = "body"))
-print(ppt, target = "Figure/Mix13_RT_heatmap_Neg.pptx")
+print(ppt, target = "Figure/Mix13_RT_deviation_heatmap_Neg.pptx")
